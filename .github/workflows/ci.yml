@@ -1,0 +1,47 @@
+name: OpenGrid-Swap CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test-pipeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+
+      - name: Install core dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install numpy pandas scipy simpy ortools gymnasium streamlit plotly folium streamlit-folium tabulate
+
+      - name: Syntax check across all Python modules
+        run: |
+          python -m py_compile src/geospatial/nh48_corridor.py
+          python -m py_compile src/geospatial/solar_profiles.py
+          python -m py_compile src/simulation/truck_physics.py
+          python -m py_compile src/simulation/swap_station.py
+          python -m py_compile src/simulation/greedy_baseline.py
+          python -m py_compile src/optimization/solar_milp_scheduler.py
+          python -m py_compile src/optimization/rl_routing_agent.py
+          python -m py_compile src/dashboard/app.py
+          python -m py_compile src/benchmark.py
+
+      - name: Run end-to-end pipeline & benchmark report (Issues #1-#6, #9)
+        run: |
+          python src/benchmark.py
+          test -f docs/BENCHMARK_REPORT.md
+
+      - name: Smoke-test Gymnasium RL routing environment (Issue #7)
+        run: |
+          python -c "from src.optimization.rl_routing_agent import NH48SwapRoutingEnv; env = NH48SwapRoutingEnv(seed=1); obs, _ = env.reset(); assert len(obs) == 4; print('✅ RL Env OK')"
