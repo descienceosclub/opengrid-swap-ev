@@ -32,7 +32,7 @@ opengrid-swap-ev/
 
 ```bash
 # 1. Clone your fork
-git clone https://github.com<your-username>/opengrid-swap-ev.git
+git clone https://github.com/<your-username>/opengrid-swap-ev.git
 cd opengrid-swap-ev
 
 # 2. Create and activate a virtual environment
