@@ -1,8 +1,8 @@
-# ⚡ opengrid-swap-ev
+# opengrid-swap-ev
 
 An open-source, grid-aware platform for EV battery swapping orchestration, station load balancing, and interoperable telemetry.
 
-## 📖 Overview
+## Overview
 
 `opengrid-swap-ev` connects EV battery swapping stations with local power grids to optimize charging schedules, reduce peak demand charges, and standardize battery-to-station communication.
 
@@ -14,7 +14,7 @@ An open-source, grid-aware platform for EV battery swapping orchestration, stati
 
 ---
 
-## 🗺️ Roadmap
+## Roadmap
 
 ### Phase 1: Core Architecture & Telemetry (Completed)
 - [x] Define open data models for Battery Packs, Swap Stations, and Vehicles
@@ -41,7 +41,7 @@ An open-source, grid-aware platform for EV battery swapping orchestration, stati
 
 ---
 
-## 🚀 Quick Start
+## Quick Start
 
 ```bash
 # Clone the repository
@@ -55,7 +55,7 @@ cp .env.example .env
 docker-compose up -d
 ```
 
-## 🤝 Contributing
+## Contributing
 
 Contributions are welcome! Please check the [Roadmap](#-roadmap) above or open an issue to discuss new features, protocol proposals, or bug fixes before submitting a pull request.
 
