@@ -1,17 +1,17 @@
-# 🚛⚡ OpenGrid-Swap: Heavy-Duty EV Battery Swap & Solar Load Optimizer
+# OpenGrid-Swap: Heavy-Duty EV Battery Swap & Solar Load Optimizer
 
 An open-source simulation and AI optimization engine built by **Descience Opensource Club (DOS Club)** to model 40-ton electric freight trucks running along the **Chennai–Bengaluru (NH48) freight corridor**.
 
-## 🌍 Why This Project Exists
+## Why This Project Exists
 Heavy-duty electric trucks are rapidly scaling globally, proving that 3-to-5-minute automated battery swapping can eliminate massive amounts of daily diesel consumption. To accelerate this transition in India using abundant **solar and wind energy**, we need smart algorithms that coordinate truck routing, swap-station inventory, and renewable microgrid charging without overloading local distribution transformers.
 
-## 🎯 Core Objectives
+## Core Objectives
 * **Geospatial Modeling:** Extract real road topology, elevation gradients, and solar irradiance profiles along the NH48 corridor.
 * **Discrete-Event Simulation:** Model heavy-duty truck arrivals, 3-minute battery swap bays, and charger queues.
 * **AI & Operations Research:** Optimize charging schedules (MILP) and truck routing (RL) to maximize solar energy utilization and minimize wait times.
 * **Interactive Visualization:** Replay corridor traffic, battery inventory, and grid load curves in real time.
 
-## 📁 Repository Structure
+## Repository Structure
 
 ```text
 opengrid-swap-ev/
@@ -28,7 +28,7 @@ opengrid-swap-ev/
 └── README.md               # Project overview & quickstart
 ```
 
-## 🚀 Quickstart
+## Quickstart
 
 ```bash
 # 1. Clone your fork
@@ -43,7 +43,7 @@ source venv/bin/activate  # On Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## 🤝 How to Contribute
+## How to Contribute
 We welcome student contributors across AI/ML, data engineering, simulation, and frontend development!
 1. Check the [**Issues**](../../issues) tab or [`ROADMAP.md`](ROADMAP.md) for open tasks.
 2. Read [`CONTRIBUTING.md`](CONTRIBUTING.md) before claiming an issue or opening a Pull Request.
